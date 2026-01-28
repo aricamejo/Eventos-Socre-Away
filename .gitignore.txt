@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.csv
+*_final.csv
+*_like_model.csv
+*.json
+.DS_Store
