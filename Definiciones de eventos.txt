@@ -1,0 +1,43 @@
+| type                       | Definición (qué representa)                                                                                                               |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Pass                       | Pase (incluye pases rasos/altos según qualifiers).                                                                                        |
+| Out                        | Balón fuera (suele representar reinicios como saque de banda o saque de arco; no incluye córners, que suelen venir como `CornerAwarded`). |
+| Aerial                     | Duelo aéreo / disputa aérea.                                                                                                              |
+| BallRecovery               | Recuperación de balón (ganar posesión tras disputa/segunda jugada).                                                                       |
+| BallTouch                  | Toque de balón (control/primer toque u acción mínima registrada).                                                                         |
+| Foul                       | Falta cometida (evento de infracción sancionada).                                                                                         |
+| Clearance                  | Despeje (acción defensiva para alejar la pelota).                                                                                         |
+| Tackle                     | Entrada / quite (intento de recuperar balón mediante tackle).                                                                             |
+| TakeOn                     | Regate / 1v1 (intento de superar a un rival con conducción).                                                                              |
+| CornerAwarded              | Córner concedido (se fuerza/otorga un tiro de esquina).                                                                                   |
+| Save                       | Atajada (acción del arquero deteniendo un tiro).                                                                                          |
+| KeeperPickup               | Arquero recoge/atrapa la pelota (pickup).                                                                                                 |
+| SavedShot                  | Tiro atajado (evento del tiro cuyo resultado es atajada). *(Suele coexistir con `Save` en el mismo partido por cómo se modelan eventos).* |
+| Interception               | Intercepción (corte de pase/trajectoria).                                                                                                 |
+| Dispossessed               | Pérdida de balón por presión/robo (el jugador es desposeído).                                                                             |
+| FailedDefensiveAction      | Acción defensiva fallida / incompleta (ej. intento de tackle o intervención sin quedar en posesión clara).                                |
+| Challenge                  | Disputa / challenge (duelo genérico).                                                                                                     |
+| Card                       | Tarjeta (amarilla/roja/segunda amarilla; el detalle suele estar en qualifiers).                                                           |
+| Error                      | Error leading to… (error registrado por el feed; a veces vinculado a una ocasión).                                                        |
+| BlockedPass                | Pase bloqueado (el intento de pase es bloqueado).                                                                                         |
+| MissedShots                | Tiro desviado / fuera (no va a puerta).                                                                                                   |
+| GoalkeeperRestart          | Reinicio desde el arquero tras controlar/atar/recibir (sale jugando con pie o pelotazo).                                                  |
+| End                        | Fin de período/partido (evento de marcador temporal).                                                                                     |
+| SubstitutionOn             | Ingreso por sustitución.                                                                                                                  |
+| SubstitutionOff            | Salida por sustitución.                                                                                                                   |
+| Start                      | Inicio de período/partido.                                                                                                                |
+| FormationChange            | Cambio de formación (durante el partido).                                                                                                 |
+| OffsideProvoked            | Offside provocado (el rival cae en fuera de juego por línea/acción).                                                                      |
+| OffsidePass                | Pase en offside (pase que termina en fuera de juego).                                                                                     |
+| ContentiousRefereeDecision | Decisión arbitral polémica / “talking point” registrada por el feed.                                                                      |
+| FormationSet               | Formación establecida (set inicial o ajuste formal).                                                                                      |
+| InjuryTimeAnnouncement     | Anuncio de tiempo añadido (descuento).                                                                                                    |
+| FoulThrowIn                | Saque de banda mal ejecutado (lateral para el rival).                                                                                     |
+| ShieldBallOpp              | Proteger el balón para que salga (shield ball).                                                                                           |
+| KeeperSweeper              | Arquero “líbero” (sale del área/actúa como último hombre).                                                                                |
+| Post                       | Tiro al poste/travesaño.                                                                                                                  |
+| Punch                      | Arquero despeja de puños.                                                                                                                 |
+| DroppedBallRestart         | Reinicio por bote a tierra (dropped ball).                                                                                                |
+| Claim                      | Arquero “claim” (sale y captura un centro/pelota aérea).                                                                                  |
+| Goal                       | Gol (evento de finalización con gol).                                                                                                     |
+| type_84                    | **VAR review / acción revisada por VAR**           |
